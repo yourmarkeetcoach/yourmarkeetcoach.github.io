@@ -98,10 +98,9 @@ sizes="(max-width:800px) 100vw, 760px">
 <footer><div class="wrap"><p>For private use only. AI-generated information, not financial or investment advice. Trading involves risk of loss.</p></div></footer>
 <script>
 document.getElementById('try-btn').addEventListener('click',function(){
-var l=document.getElementById('LAUNCHER_ID');
-if(l)l.click();
+if(window.Elsie)window.Elsie.open();
 });
 </script>
-<script src='SERVER_URL/widget.js' data-api='SERVER_URL/chat' defer></script>
+<script src='https://YOUR-APP.onrender.com/widget.js' defer></script>
 </body>
 </html>
